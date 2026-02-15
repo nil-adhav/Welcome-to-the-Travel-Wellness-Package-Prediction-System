@@ -307,17 +307,6 @@ To improve this application:
 3. Implement additional ML models
 4. Improve data preprocessing
 
-## 📄 License
-
-This project is created for educational and business purposes.
-
-## 📞 Support
-
-For issues or questions:
-1. Check the troubleshooting section
-2. Verify all dependencies are installed
-3. Ensure data files are in the correct location
-4. Review the console output for error messages
 
 ## 🎓 Learning Outcomes
 
